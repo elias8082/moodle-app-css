@@ -1,0 +1,72 @@
+/* =======================================================
+   CSS DE PRUEBA PARA MOODLE APP
+   Autor: Elias
+   Uso: Pruebas visuales en la App Moodle
+   ======================================================= */
+
+/* Fondo general para confirmar que el CSS se aplica */
+ion-app {
+    background: red !important;
+  }
+
+/* Centrar encabezados */
+ion-title,
+h1, h2, h3, h4, h5 {
+    text-align: center !important;
+}
+
+/* Ajustar tamaño general del texto */
+body, ion-content {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+}
+
+/* Botones más grandes y visibles */
+ion-button, button, .button {
+    width: 100% !important;
+    border-radius: 14px !important;
+    font-size: 16px !important;
+    padding: 12px 14px !important;
+}
+
+/* Espaciado general */
+ion-content {
+    padding: 12px !important;
+}
+
+/* Tarjetas más amigables */
+ion-card {
+    border-radius: 16px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1) !important;
+}
+
+/* Input más legibles */
+ion-input, ion-textarea, input, textarea {
+    font-size: 15px !important;
+}
+
+/* Ocultar footer inferior si existe */
+ion-footer {
+    display: none !important;
+}
+
+/* Mensaje visual para confirmar que el CSS cargó */
+ion-toolbar {
+    border-top: 4px solid #007bff !important;
+}
+
+/* Quitar subrayado a enlaces */
+a {
+    text-decoration: none !important;
+}
+
+/* Ajuste de imágenes */
+img {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+/* Mejor scroll */
+ion-content {
+    scroll-behavior: smooth !important;
+}
